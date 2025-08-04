@@ -1,0 +1,47 @@
+# Entornos virtuales
+.venv/
+venv/
+ENV/
+env/
+__pypackages__/
+
+# Archivos de caché de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Archivos de configuración de IDEs y editores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Archivos de dependencias y builds
+*.egg-info/
+dist/
+build/
+wheels/
+pip-wheel-metadata/
+parts/
+var/
+sdist/
+*.egg
+
+# Archivos de testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Archivos de configuración de linters
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Archivos de entorno
+.env
+.env.*
+
+# Logs
+*.log

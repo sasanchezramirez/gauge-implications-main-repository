@@ -1,0 +1,30 @@
+[project]
+name = "modular-monolith-api"
+version = "0.1.0"
+description = "API Gateway principal para una arquitectura de monolito modular. Integra y expone módulos de negocio como microservicios desacoplados."
+authors = [
+    {name = "Your Name", email = "you@example.com"},
+]
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+
+dependencies = [
+    "fastapi>=0.100.0",
+    "uvicorn[standard]>=0.23.0",
+    "pydantic-settings>=2.0.0",
+    # --- Módulos de Negocio ---
+    # Cada módulo de negocio se instala directamente desde su repositorio Git.
+    # Pip normalizará el nombre del paquete (reemplazando guiones con guiones bajos para la importación).
+    "chaplin-poop-manager @ git+https://github.com/example/chaplin-poop-manager.git#egg=chaplin-poop-manager",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "httpx>=0.24.0", # Requerido por TestClient de FastAPI
+]
+
+[tool.setuptools]
+packages = ["src"]
+package-dir = {"" = "."}
